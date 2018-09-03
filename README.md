@@ -1,8 +1,7 @@
 # EnderPath
 
-Small C++ sandbox for grid navigation.
-DFS: checks if a path exists
-BFS: shortest path on an unweighted grid
+Originally started in 2013 as a small DFS/BFS grid sandbox.
+Revisited in 2018 with an A* pathfinding engine.
 
 ## Build
 ```bash
